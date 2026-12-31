@@ -1,0 +1,31 @@
+- insert:
+    - id: fish-learn
+      name: dsh-fish-learn
+      config:
+        enabled: true
+        maxInjected: 3
+        maxChars: 300
+        minConfidence: 0.4
+        maxLessons: 200
+        autonomy:
+          enabled: true
+          mindCwd: "F:\\Project"
+          agentPreset: null
+          initialDelayMinutes: 30
+          defaultWakeMinutes: 480
+          minWakeSeconds: 1
+          maxWakeSeconds: 172800
+          maxWakesPerDay: 6
+          dailyTokenBudget: 500000
+          wakeSoftTokenBudget: 300000
+          autoApproveBuilds: true
+          rollbackOnFailure: true
+          defaultRegistry: "https://registry.npmmirror.com"
+        context:
+          enabled: true
+          keepMaxChars: 800
+          maxPreviewChars: 80
+          maxScanNodes: 20
+          allowColdResume: false
+          pendingTtlMinutes: 60
+          compactionTimeoutSeconds: 120
